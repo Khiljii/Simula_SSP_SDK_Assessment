@@ -1,0 +1,130 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "title": "Frozen Guardian",
+      "image": "/anime-magical-girl-with-blue-hair-and-ornate-dress.jpg",
+      "artist": "DragonLore",
+      "artistInitials": "DL",
+      "artistGradient": "from-blue-500 to-cyan-500",
+      "likes": 342,
+      "height": 320,
+      "featured": false
+    },
+    {
+      "id": 2,
+      "title": "Enchanted Woods",
+      "image": "/anime-style-mystical-forest-with-glowing-lights-an.jpg",
+      "artist": "SkyWatcher",
+      "artistInitials": "SW",
+      "artistGradient": "from-amber-500 to-orange-500",
+      "likes": 213,
+      "height": 360,
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Celestial Gaze",
+      "image": "/anime-girl-with-starry-eyes-and-cosmic-theme-looki.jpg",
+      "artist": "StarMaster",
+      "artistInitials": "SM",
+      "artistGradient": "from-indigo-500 to-purple-500",
+      "likes": 295,
+      "height": 280,
+      "featured": true,
+      "featuredGradient": "from-green-500 to-blue-500"
+    },
+    {
+      "id": 4,
+      "title": "Shadow Wanderer",
+      "image": "/anime-boy-with-mysterious-aura-dark-cloak-silver-.jpg",
+      "artist": "GhostShadow",
+      "artistInitials": "GS",
+      "artistGradient": "from-slate-500 to-gray-500",
+      "likes": 189,
+      "height": 350,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "title": "Ethereal Beauty",
+      "image": "/anime-elf-woman-with-long-flowing-hair-and-elegant.jpg",
+      "artist": "MysticKnight",
+      "artistInitials": "MK",
+      "artistGradient": "from-green-500 to-emerald-500",
+      "likes": 89,
+      "height": 420,
+      "featured": true,
+      "featuredGradient": "from-purple-500 to-pink-500"
+    },
+    {
+      "id": 6,
+      "title": "Spring Serenity",
+      "image": "/anime-style-valley-with-cherry-blossoms-and-mounta.jpg",
+      "artist": "CherryDream",
+      "artistInitials": "CD",
+      "artistGradient": "from-pink-500 to-rose-500",
+      "likes": 178,
+      "height": 380,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "title": "Quiet Moments",
+      "image": "/anime-girl-sitting-peacefully-reading-book-in-sunl.jpg",
+      "artist": "BookWorm",
+      "artistInitials": "BW",
+      "artistGradient": "from-yellow-500 to-amber-500",
+      "likes": 134,
+      "height": 290,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "title": "Steel Guardian",
+      "image": "/anime-mecha-robot-with-pilot-in-cockpit-dramatic-l.jpg",
+      "artist": "MechPilot",
+      "artistInitials": "MP",
+      "artistGradient": "from-gray-500 to-zinc-500",
+      "likes": 523,
+      "height": 330,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "title": "Cozy Cafe Moment",
+      "image": "/anime-girl-with-brown-hair-drinking-boba-tea-in-co.jpg",
+      "artist": "ArtisticReality",
+      "artistInitials": "AR",
+      "artistGradient": "from-purple-500 to-pink-500",
+      "likes": 127,
+      "height": 280,
+      "featured": true,
+      "featuredGradient": "from-green-500 to-blue-500"
+    },
+    {
+      "id": 10,
+      "title": "Land of the Giants",
+      "image": "/anime-adventure-scene-with-characters-exploring-gi.jpg",
+      "artist": "AdventureVibe",
+      "artistInitials": "AV",
+      "artistGradient": "from-teal-500 to-cyan-500",
+      "likes": 267,
+      "height": 400,
+      "featured": true,
+      "featuredGradient": "from-green-500 to-blue-500"
+    },
+    {
+      "id": 11,
+      "title": "Cosmic Wonder",
+      "image": "/anime-dragon-with-glowing-scales-flying-over-mount.jpg",
+      "artist": "DragonFire",
+      "artistInitials": "DF",
+      "artistGradient": "from-violet-500 to-purple-500",
+      "likes": 612,
+      "height": 390,
+      "featured": true,
+      "featuredGradient": "from-green-500 to-blue-500"
+    }
+  ]
+}
